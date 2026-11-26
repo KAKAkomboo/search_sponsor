@@ -1,0 +1,511 @@
+[
+  {
+    "id": "e000",
+    "name": "Open Air KNU 2023",
+    "type": "cultural",
+    "topics": [
+      "charity",
+      "culture"
+    ],
+    "audience_size": 1485,
+    "budget_needed": 6800,
+    "year": 2023,
+    "description": "Open Air KNU 2023: захід типу «cultural» для студентів. Теми: волонтерство та благодійність, культура, мистецтво та дозвілля. Очікувана аудиторія — 1485 учасників, місто: Київ."
+  },
+  {
+    "id": "e001",
+    "name": "Спартакіада UCU 2026",
+    "type": "sports",
+    "topics": [
+      "sport",
+      "charity"
+    ],
+    "audience_size": 402,
+    "budget_needed": 3500,
+    "year": 2026,
+    "description": "Спартакіада UCU 2026: захід типу «sports» для студентів. Теми: спорт і здоровий спосіб життя, волонтерство та благодійність. Очікувана аудиторія — 402 учасників, місто: Львів."
+  },
+  {
+    "id": "e002",
+    "name": "Volunteer Day LNU 2025",
+    "type": "charity",
+    "topics": [
+      "sustainability",
+      "charity"
+    ],
+    "audience_size": 191,
+    "budget_needed": 2500,
+    "year": 2025,
+    "description": "Volunteer Day LNU 2025: захід типу «charity» для студентів. Теми: сталий розвиток і екологія, волонтерство та благодійність. Очікувана аудиторія — 191 учасників, місто: Київ."
+  },
+  {
+    "id": "e003",
+    "name": "Case Cup KNU 2025",
+    "type": "case_solving",
+    "topics": [
+      "engineering"
+    ],
+    "audience_size": 117,
+    "budget_needed": 4800,
+    "year": 2025,
+    "description": "Case Cup KNU 2025: захід типу «case_solving» для студентів. Теми: інженерія та технічні кейси. Очікувана аудиторія — 117 учасників, місто: Київ."
+  },
+  {
+    "id": "e004",
+    "name": "Форум LNU 2026",
+    "type": "conference",
+    "topics": [
+      "fintech"
+    ],
+    "audience_size": 527,
+    "budget_needed": 8300,
+    "year": 2026,
+    "description": "Форум LNU 2026: захід типу «conference» для студентів. Теми: фінтех та цифрові платежі. Очікувана аудиторія — 527 учасників, місто: Київ."
+  },
+  {
+    "id": "e005",
+    "name": "Вечір UCU 2025",
+    "type": "cultural",
+    "topics": [
+      "marketing",
+      "culture"
+    ],
+    "audience_size": 1468,
+    "budget_needed": 6100,
+    "year": 2025,
+    "description": "Вечір UCU 2025: захід типу «cultural» для студентів. Теми: маркетинг, медіа та дизайн, культура, мистецтво та дозвілля. Очікувана аудиторія — 1468 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e006",
+    "name": "CodeFest KNU 2023",
+    "type": "hackathon",
+    "topics": [
+      "cybersecurity",
+      "fintech",
+      "ai"
+    ],
+    "audience_size": 115,
+    "budget_needed": 3700,
+    "year": 2023,
+    "description": "CodeFest KNU 2023: захід типу «hackathon» для студентів. Теми: кібербезпека, фінтех та цифрові платежі, штучний інтелект і машинне навчання. Очікувана аудиторія — 115 учасників, місто: Київ."
+  },
+  {
+    "id": "e007",
+    "name": "DevSprint Kyiv 2025",
+    "type": "hackathon",
+    "topics": [
+      "entrepreneurship",
+      "software"
+    ],
+    "audience_size": 179,
+    "budget_needed": 10400,
+    "year": 2025,
+    "description": "DevSprint Kyiv 2025: захід типу «hackathon» для студентів. Теми: стартапи та підприємництво, розробка програмного забезпечення. Очікувана аудиторія — 179 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e008",
+    "name": "Run KPI 2026",
+    "type": "sports",
+    "topics": [
+      "sport",
+      "charity"
+    ],
+    "audience_size": 201,
+    "budget_needed": 4800,
+    "year": 2026,
+    "description": "Run KPI 2026: захід типу «sports» для студентів. Теми: спорт і здоровий спосіб життя, волонтерство та благодійність. Очікувана аудиторія — 201 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e009",
+    "name": "Форум LNU 2023",
+    "type": "conference",
+    "topics": [
+      "fintech",
+      "entrepreneurship"
+    ],
+    "audience_size": 391,
+    "budget_needed": 9900,
+    "year": 2023,
+    "description": "Форум LNU 2023: захід типу «conference» для студентів. Теми: фінтех та цифрові платежі, стартапи та підприємництво. Очікувана аудиторія — 391 учасників, місто: Одеса."
+  },
+  {
+    "id": "e010",
+    "name": "Open Air KPI 2023",
+    "type": "cultural",
+    "topics": [
+      "culture",
+      "marketing"
+    ],
+    "audience_size": 765,
+    "budget_needed": 3100,
+    "year": 2023,
+    "description": "Open Air KPI 2023: захід типу «cultural» для студентів. Теми: культура, мистецтво та дозвілля, маркетинг, медіа та дизайн. Очікувана аудиторія — 765 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e011",
+    "name": "Ярмарок кар'єри UCU 2024",
+    "type": "career_fair",
+    "topics": [
+      "careers"
+    ],
+    "audience_size": 983,
+    "budget_needed": 4000,
+    "year": 2024,
+    "description": "Ярмарок кар'єри UCU 2024: захід типу «career_fair» для студентів. Теми: кар'єрний розвиток і працевлаштування студентів. Очікувана аудиторія — 983 учасників, місто: Київ."
+  },
+  {
+    "id": "e012",
+    "name": "Благодійний вечір UCU 2023",
+    "type": "charity",
+    "topics": [
+      "charity",
+      "sustainability"
+    ],
+    "audience_size": 228,
+    "budget_needed": 1100,
+    "year": 2023,
+    "description": "Благодійний вечір UCU 2023: захід типу «charity» для студентів. Теми: волонтерство та благодійність, сталий розвиток і екологія. Очікувана аудиторія — 228 учасників, місто: Львів."
+  },
+  {
+    "id": "e013",
+    "name": "Run UCU 2023",
+    "type": "sports",
+    "topics": [
+      "sport",
+      "charity"
+    ],
+    "audience_size": 126,
+    "budget_needed": 1900,
+    "year": 2023,
+    "description": "Run UCU 2023: захід типу «sports» для студентів. Теми: спорт і здоровий спосіб життя, волонтерство та благодійність. Очікувана аудиторія — 126 учасників, місто: Одеса."
+  },
+  {
+    "id": "e014",
+    "name": "Форум KNU 2024",
+    "type": "conference",
+    "topics": [
+      "energy"
+    ],
+    "audience_size": 421,
+    "budget_needed": 4900,
+    "year": 2024,
+    "description": "Форум KNU 2024: захід типу «conference» для студентів. Теми: енергетика та відновлювані джерела. Очікувана аудиторія — 421 учасників, місто: Одеса."
+  },
+  {
+    "id": "e015",
+    "name": "CodeFest Online 2023",
+    "type": "hackathon",
+    "topics": [
+      "fintech"
+    ],
+    "audience_size": 194,
+    "budget_needed": 8900,
+    "year": 2023,
+    "description": "CodeFest Online 2023: захід типу «hackathon» для студентів. Теми: фінтех та цифрові платежі. Очікувана аудиторія — 194 учасників, місто: Львів."
+  },
+  {
+    "id": "e016",
+    "name": "Run KNU 2023",
+    "type": "sports",
+    "topics": [
+      "charity"
+    ],
+    "audience_size": 569,
+    "budget_needed": 1100,
+    "year": 2023,
+    "description": "Run KNU 2023: захід типу «sports» для студентів. Теми: волонтерство та благодійність. Очікувана аудиторія — 569 учасників, місто: Дніпро."
+  },
+  {
+    "id": "e017",
+    "name": "Open Air Online 2023",
+    "type": "cultural",
+    "topics": [
+      "marketing"
+    ],
+    "audience_size": 1108,
+    "budget_needed": 2100,
+    "year": 2023,
+    "description": "Open Air Online 2023: захід типу «cultural» для студентів. Теми: маркетинг, медіа та дизайн. Очікувана аудиторія — 1108 учасників, місто: Львів."
+  },
+  {
+    "id": "e018",
+    "name": "CodeFest Online 2025",
+    "type": "hackathon",
+    "topics": [
+      "cybersecurity",
+      "entrepreneurship"
+    ],
+    "audience_size": 177,
+    "budget_needed": 11700,
+    "year": 2025,
+    "description": "CodeFest Online 2025: захід типу «hackathon» для студентів. Теми: кібербезпека, стартапи та підприємництво. Очікувана аудиторія — 177 учасників, місто: Одеса."
+  },
+  {
+    "id": "e019",
+    "name": "Case Battle KNU 2024",
+    "type": "case_solving",
+    "topics": [
+      "careers"
+    ],
+    "audience_size": 227,
+    "budget_needed": 6800,
+    "year": 2024,
+    "description": "Case Battle KNU 2024: захід типу «case_solving» для студентів. Теми: кар'єрний розвиток і працевлаштування студентів. Очікувана аудиторія — 227 учасників, місто: Львів."
+  },
+  {
+    "id": "e020",
+    "name": "Case Battle LNU 2025",
+    "type": "case_solving",
+    "topics": [
+      "marketing",
+      "entrepreneurship"
+    ],
+    "audience_size": 166,
+    "budget_needed": 2300,
+    "year": 2025,
+    "description": "Case Battle LNU 2025: захід типу «case_solving» для студентів. Теми: маркетинг, медіа та дизайн, стартапи та підприємництво. Очікувана аудиторія — 166 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e021",
+    "name": "TechConf KNU 2023",
+    "type": "conference",
+    "topics": [
+      "energy",
+      "fintech"
+    ],
+    "audience_size": 218,
+    "budget_needed": 5500,
+    "year": 2023,
+    "description": "TechConf KNU 2023: захід типу «conference» для студентів. Теми: енергетика та відновлювані джерела, фінтех та цифрові платежі. Очікувана аудиторія — 218 учасників, місто: Київ."
+  },
+  {
+    "id": "e022",
+    "name": "Вечір KPI 2025",
+    "type": "cultural",
+    "topics": [
+      "culture",
+      "charity"
+    ],
+    "audience_size": 1401,
+    "budget_needed": 6100,
+    "year": 2025,
+    "description": "Вечір KPI 2025: захід типу «cultural» для студентів. Теми: культура, мистецтво та дозвілля, волонтерство та благодійність. Очікувана аудиторія — 1401 учасників, місто: Дніпро."
+  },
+  {
+    "id": "e023",
+    "name": "Форум Online 2023",
+    "type": "conference",
+    "topics": [
+      "ai",
+      "sustainability",
+      "fintech"
+    ],
+    "audience_size": 469,
+    "budget_needed": 9800,
+    "year": 2023,
+    "description": "Форум Online 2023: захід типу «conference» для студентів. Теми: штучний інтелект і машинне навчання, сталий розвиток і екологія, фінтех та цифрові платежі. Очікувана аудиторія — 469 учасників, місто: Львів."
+  },
+  {
+    "id": "e024",
+    "name": "Career Day LNU 2025",
+    "type": "career_fair",
+    "topics": [
+      "careers"
+    ],
+    "audience_size": 521,
+    "budget_needed": 4900,
+    "year": 2025,
+    "description": "Career Day LNU 2025: захід типу «career_fair» для студентів. Теми: кар'єрний розвиток і працевлаштування студентів. Очікувана аудиторія — 521 учасників, місто: Одеса."
+  },
+  {
+    "id": "e025",
+    "name": "Job Fair Kyiv 2024",
+    "type": "career_fair",
+    "topics": [
+      "careers"
+    ],
+    "audience_size": 847,
+    "budget_needed": 2200,
+    "year": 2024,
+    "description": "Job Fair Kyiv 2024: захід типу «career_fair» для студентів. Теми: кар'єрний розвиток і працевлаштування студентів. Очікувана аудиторія — 847 учасників, місто: Харків."
+  },
+  {
+    "id": "e026",
+    "name": "TechConf UCU 2026",
+    "type": "conference",
+    "topics": [
+      "ai",
+      "energy"
+    ],
+    "audience_size": 296,
+    "budget_needed": 13300,
+    "year": 2026,
+    "description": "TechConf UCU 2026: захід типу «conference» для студентів. Теми: штучний інтелект і машинне навчання, енергетика та відновлювані джерела. Очікувана аудиторія — 296 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e027",
+    "name": "Open Air KNU 2026",
+    "type": "cultural",
+    "topics": [
+      "culture"
+    ],
+    "audience_size": 1286,
+    "budget_needed": 3300,
+    "year": 2026,
+    "description": "Open Air KNU 2026: захід типу «cultural» для студентів. Теми: культура, мистецтво та дозвілля. Очікувана аудиторія — 1286 учасників, місто: Харків."
+  },
+  {
+    "id": "e028",
+    "name": "Career Day UCU 2023",
+    "type": "career_fair",
+    "topics": [
+      "careers"
+    ],
+    "audience_size": 964,
+    "budget_needed": 8400,
+    "year": 2023,
+    "description": "Career Day UCU 2023: захід типу «career_fair» для студентів. Теми: кар'єрний розвиток і працевлаштування студентів. Очікувана аудиторія — 964 учасників, місто: Львів."
+  },
+  {
+    "id": "e029",
+    "name": "Благодійний вечір Online 2026",
+    "type": "charity",
+    "topics": [
+      "charity"
+    ],
+    "audience_size": 199,
+    "budget_needed": 2300,
+    "year": 2026,
+    "description": "Благодійний вечір Online 2026: захід типу «charity» для студентів. Теми: волонтерство та благодійність. Очікувана аудиторія — 199 учасників, місто: Дніпро."
+  },
+  {
+    "id": "e030",
+    "name": "Case Battle Kyiv 2023",
+    "type": "case_solving",
+    "topics": [
+      "engineering",
+      "careers"
+    ],
+    "audience_size": 148,
+    "budget_needed": 5000,
+    "year": 2023,
+    "description": "Case Battle Kyiv 2023: захід типу «case_solving» для студентів. Теми: інженерія та технічні кейси, кар'єрний розвиток і працевлаштування студентів. Очікувана аудиторія — 148 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e031",
+    "name": "Спартакіада UCU 2023",
+    "type": "sports",
+    "topics": [
+      "charity",
+      "sport"
+    ],
+    "audience_size": 325,
+    "budget_needed": 4000,
+    "year": 2023,
+    "description": "Спартакіада UCU 2023: захід типу «sports» для студентів. Теми: волонтерство та благодійність, спорт і здоровий спосіб життя. Очікувана аудиторія — 325 учасників, місто: Харків."
+  },
+  {
+    "id": "e032",
+    "name": "Career Day KNU 2023",
+    "type": "career_fair",
+    "topics": [
+      "careers"
+    ],
+    "audience_size": 892,
+    "budget_needed": 4700,
+    "year": 2023,
+    "description": "Career Day KNU 2023: захід типу «career_fair» для студентів. Теми: кар'єрний розвиток і працевлаштування студентів. Очікувана аудиторія — 892 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e033",
+    "name": "Case Cup KNU 2025",
+    "type": "case_solving",
+    "topics": [
+      "engineering",
+      "marketing"
+    ],
+    "audience_size": 196,
+    "budget_needed": 3400,
+    "year": 2025,
+    "description": "Case Cup KNU 2025: захід типу «case_solving» для студентів. Теми: інженерія та технічні кейси, маркетинг, медіа та дизайн. Очікувана аудиторія — 196 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e034",
+    "name": "DevSprint KNU 2026",
+    "type": "hackathon",
+    "topics": [
+      "ai",
+      "fintech",
+      "entrepreneurship"
+    ],
+    "audience_size": 300,
+    "budget_needed": 8100,
+    "year": 2026,
+    "description": "DevSprint KNU 2026: захід типу «hackathon» для студентів. Теми: штучний інтелект і машинне навчання, фінтех та цифрові платежі, стартапи та підприємництво. Очікувана аудиторія — 300 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e035",
+    "name": "Вечір KNU 2024",
+    "type": "cultural",
+    "topics": [
+      "marketing",
+      "culture",
+      "charity"
+    ],
+    "audience_size": 242,
+    "budget_needed": 4200,
+    "year": 2024,
+    "description": "Вечір KNU 2024: захід типу «cultural» для студентів. Теми: маркетинг, медіа та дизайн, культура, мистецтво та дозвілля, волонтерство та благодійність. Очікувана аудиторія — 242 учасників, місто: Вінниця."
+  },
+  {
+    "id": "e036",
+    "name": "Форум KNU 2026",
+    "type": "conference",
+    "topics": [
+      "fintech"
+    ],
+    "audience_size": 258,
+    "budget_needed": 8000,
+    "year": 2026,
+    "description": "Форум KNU 2026: захід типу «conference» для студентів. Теми: фінтех та цифрові платежі. Очікувана аудиторія — 258 учасників, місто: Одеса."
+  },
+  {
+    "id": "e037",
+    "name": "DevSprint Kyiv 2023",
+    "type": "hackathon",
+    "topics": [
+      "cybersecurity",
+      "entrepreneurship",
+      "ai"
+    ],
+    "audience_size": 165,
+    "budget_needed": 5800,
+    "year": 2023,
+    "description": "DevSprint Kyiv 2023: захід типу «hackathon» для студентів. Теми: кібербезпека, стартапи та підприємництво, штучний інтелект і машинне навчання. Очікувана аудиторія — 165 учасників, місто: Київ."
+  },
+  {
+    "id": "e038",
+    "name": "Спартакіада LNU 2023",
+    "type": "sports",
+    "topics": [
+      "charity",
+      "sport"
+    ],
+    "audience_size": 251,
+    "budget_needed": 2700,
+    "year": 2023,
+    "description": "Спартакіада LNU 2023: захід типу «sports» для студентів. Теми: волонтерство та благодійність, спорт і здоровий спосіб життя. Очікувана аудиторія — 251 учасників, місто: Львів."
+  },
+  {
+    "id": "e039",
+    "name": "Job Fair Online 2026",
+    "type": "career_fair",
+    "topics": [
+      "careers"
+    ],
+    "audience_size": 662,
+    "budget_needed": 8300,
+    "year": 2026,
+    "description": "Job Fair Online 2026: захід типу «career_fair» для студентів. Теми: кар'єрний розвиток і працевлаштування студентів. Очікувана аудиторія — 662 учасників, місто: Одеса."
+  }
+]

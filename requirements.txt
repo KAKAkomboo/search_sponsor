@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+catboost
+sentence-transformers   # для якісних multilingual embeddings (backend=st)
+# наступні етапи:
+# torch
+# torch-geometric
+# pulp
+# anthropic

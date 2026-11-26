@@ -1,0 +1,11 @@
+[
+    {
+        "id": "event_best_01",
+        "organisation": "BEST",
+        "title": "BEST hackathon",
+        "domain_tags": ["hackathon", "technology", "innovation", "AI"],
+        "target_audience": "students",
+        "needed_resources": ["mentors", "sponsors", "venue", "prizes"],
+        "search_queries": ["hackathon", "technology", "innovation", "AI", "student competition"]
+    }
+]
