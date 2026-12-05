@@ -1,10 +1,10 @@
-pandas
 numpy
+pandas
+scipy
 scikit-learn
-catboost
-sentence-transformers   # для якісних multilingual embeddings (backend=st)
-# наступні етапи:
-# torch
-# torch-geometric
-# pulp
-# anthropic
+xgboost
+streamlit>=1.50
+anthropic            # LLM-листи та пошук партнерів через Claude (потрібен ANTHROPIC_API_KEY)
+requests             # для DuckDuckGo-бекенду
+ddgs                 # пошук без ключа (опційно)
+sentence-transformers  # якісні multilingual embeddings (опційно; без нього працює TF-IDF)

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Віртуальні середовища
+.venv/
+venv/
+env/
+
+# Секрети (ключ Claude API тощо) — НІКОЛИ не комітити
+.env
+*.key
+
+# Артефакти навчання та згенеровані дані
+catboost_info/
+data/processed/
+*.npz
+
+# Кеш моделей / ноутбуків
+.ipynb_checkpoints/
+.cache/
+.streamlit/secrets.toml
+
+# IDE / ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

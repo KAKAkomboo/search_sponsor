@@ -25,6 +25,9 @@ class Matcher:
     def similarity(self, event_id) -> np.ndarray:
         return self.C @ self.E[event_id]
 
+    def similarity_text(self, text) -> np.ndarray:
+        return self.C @ self.emb.encode([text])[0]
+
     def rank(self, event_text: str = None, event_id: str = None, top_k=10) -> pd.DataFrame:
         """Топ компаній для існуючого івента (event_id) або довільного опису (event_text)."""
         sims = self.similarity(event_id) if event_id else self.C @ self.emb.encode([event_text])[0]

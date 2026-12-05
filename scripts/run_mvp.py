@@ -1,4 +1,4 @@
-"""End-to-end MVP: embeddings -> ранжування -> CatBoost -> топ компаній з ймовірностями.
+"""End-to-end MVP: embeddings -> ранжування -> XGBoost -> топ компаній з ймовірностями.
 Запуск з кореня проєкту:  python -m scripts.run_mvp [--backend auto|st|tfidf]
 """
 import argparse, itertools
