@@ -74,7 +74,7 @@ class SponsorSystem:
         F["gnn_score"] = self.gnn.score_new_event(self.builder, e)
         F["p"] = self.pred_full.predict_proba(F)
         F["name"] = [c["name"] for c in self.companies]
-        F["source"] = "база"
+        F["source"] = "демо-база (синтетика)"
         # «неочевидність»: GNN високо, а текстова схожість низько
         F["gnn_rank"] = F.gnn_score.rank(ascending=False)
         F["sim_rank"] = F.similarity.rank(ascending=False)
@@ -83,13 +83,16 @@ class SponsorSystem:
         if external:
             X = self.external_frame(e, external)
             X["p"] = self.pred_base.predict_proba(X)
-            X["source"] = "інтернет (оцінка)"
+            X["source"] = ["база партнерів" if x.get("status") else "інтернет (оцінка)" for x in external]
+            X["status"] = [x.get("status", "") for x in external]
             out.append(X)
-        cols = ["company_id", "name", "industry", "size", "source", "similarity", "gnn_score", "p", "non_obvious"]
+        cols = ["company_id", "name", "industry", "size", "source", "status", "similarity", "gnn_score", "p", "non_obvious"]
         R = pd.concat(out, ignore_index=True)
         for c in cols:
             if c not in R:
                 R[c] = np.nan if c in ("gnn_score",) else False if c == "non_obvious" else ""
+        R["status"] = R["status"].fillna("")
+        R["non_obvious"] = R["non_obvious"].fillna(False).astype(bool)
         return R[cols].sort_values("p", ascending=False).reset_index(drop=True)
 
     def external_frame(self, event, external: list[dict]) -> pd.DataFrame:

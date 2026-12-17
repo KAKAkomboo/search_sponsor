@@ -1,0 +1,21 @@
+{
+  "partner_pages": [
+    {"name": "ХПІ, кафедра АСУ — компанії-партнери", "url": "https://web.kpi.kharkov.ua/asu/?p=3640", "enabled": true},
+    {"name": "Ideas Shield — DeepTech-хакатон (DOU)", "url": "https://dou.ua/calendar/58740/", "enabled": true},
+    {"name": "Hack the Classroom — KSE (DOU)", "url": "https://dou.ua/calendar/56549/", "enabled": true},
+    {"name": "PolyTech Code Fest x SKELAR (DOU)", "url": "https://dou.ua/calendar/58566/", "enabled": true},
+    {"name": "EdTech Pulse хакатон (DOU)", "url": "https://dou.ua/calendar/57137/", "enabled": true},
+    {"name": "EBEC Ukraine, Запоріжжя (ЗНТУ)", "url": "https://zp.edu.ua/en/all-news/natsionalnyj-etap-ievropejskykh-inzhenernykh-zmahan/", "enabled": true}
+  ],
+  "site_search": {
+    "enabled": true,
+    "domains": ["dou.ua", "ain.ua", "kpi.ua", "lpnu.ua", "best-kyiv.org"],
+    "queries": [
+      "студентський хакатон партнери {topics}",
+      "спонсори студентського заходу {topics}",
+      "ярмарок вакансій студенти компанії-учасники"
+    ],
+    "results_per_query": 5,
+    "company_profile_patterns": ["dou.ua/companies/"]
+  }
+}
